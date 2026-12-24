@@ -16,10 +16,13 @@ public class UserController {
 
     private final UserService userService;
 
-    @GetMapping("/test")
-    public String test(){
+        @GetMapping("/test")
+        public String test(){
         return "Hello";
     }
+
+        @GetMapping("/test2")
+        public String test2(){return "Rest API reated successfully" ; }
 
         public UserController(UserService userService) {
             this.userService = userService;
